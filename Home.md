@@ -1,10 +1,10 @@
 Welcome to the proyectAccount wiki!
 Wiki del Proyecto "Operaciones Bancarias"
 
- Resumen del Proyecto
+# Resumen del Proyecto
 El proyecto "Operaciones Bancarias" es una aplicación simple que permite realizar operaciones bancarias básicas, como crear cuentas bancarias, realizar depósitos, retiros y consultar saldos. Está diseñado para demostrar conceptos básicos de programación web y aplicaciones de Spring Boot.
 
-Configuración del Entorno de Desarrollo
+## Configuración del Entorno de Desarrollo
 Para configurar el entorno de desarrollo y ejecutar este proyecto, sigue estos pasos:
 
 1. Asegúrate de tener instalado Java Development Kit (JDK) en tu sistema.
@@ -21,7 +21,7 @@ El proyecto sigue una estructura de paquetes típica de una aplicación Spring B
 - `com.count.Count.Service`: Contiene el servicio `AccountService` para gestionar las cuentas.
 - `com.count.Count.RestController`: Define endpoints REST para gestionar cuentas bancarias.
 
-Dependencias
+# Dependencias
 Las principales dependencias del proyecto se gestionan a través de Maven y se encuentran en el archivo `pom.xml`. Asegúrate de que las dependencias necesarias, como Spring Boot, estén correctamente configuradas.
 
  Configuración
@@ -39,7 +39,7 @@ El proyecto sigue una arquitectura MVC (Modelo-Vista-Controlador) básica, donde
 Pruebas
 El proyecto actualmente no incluye pruebas automatizadas, pero se pueden agregar fácilmente pruebas unitarias y de integración para garantizar la calidad del código.
 
-Contribución
+# Contribución
 Si deseas contribuir al proyecto, asegúrate de seguir las prácticas de desarrollo adecuadas. Puedes colaborar agregando nuevas características, corrigiendo errores o mejorando la documentación. Asegúrate de crear ramas separadas y enviar solicitudes de extracción (pull requests) para que las contribuciones puedan ser revisadas y fusionadas.
 
 Problemas y Soluciones Frecuentes
@@ -49,14 +49,21 @@ Problemas y Soluciones Frecuentes
 - **Problema**: Las operaciones de depósito y retiro no funcionan.  
   **Solución**: Verifica que estás proporcionando el número de cuenta correcto y una cantidad válida.
 
-Recursos Adicionales
+## Recursos Adicionales
 - [Documentación de Spring Boot](https://spring.io/projects/spring-boot)
 - [Guía de Thymeleaf para Spring](https://www.thymeleaf.org/doc/tutorials/3.0/thymeleafspring.html)
 
-Equipo
+# Equipo
 - [BetoGarzon, Rubén Zancas, Reyber Rivas] (BetoGarzon@email.com, Ruben32011@hotmail.es, Reyberrivas726@gmail.com): Desarrolladores principales y propietarios del proyecto.
 
 
 Link:http://localhost:63342/Account/templates/createAccount.html?_ijt=640vpsmtbm1dn9hrq5bigh1v79&_ij_reload=RELOAD_ON_SAVE
 
 ![imatge](https://github.com/BetoGarzon/proyectAccount/assets/148949120/8f461f70-e72f-4bf3-af14-3b8a75f43218)
+
+
+# API rest
+
+## postman
+
+[docs account](https://documenter.getpostman.com/view/31059300/2s9YXiZMdo)
